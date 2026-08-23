@@ -1,7 +1,7 @@
 import React from "react";
 import {Tooltip} from "../../components/tooltip/Tooltip";
 import ComponentDemo from "../ComponentsDemo";
-// import PropsTable from "@/components/Personal/PropsTable";
+
 
 const TooltipPage: React.FC = () => {
   const topCode = `<Tooltip text="Delete" position="top">
